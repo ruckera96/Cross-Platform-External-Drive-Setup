@@ -39,6 +39,3 @@ The drive was formatted as exFAT with a GUID Partition Map, and file access was 
 
 This project documents drive initialization, formatting, and compatibility checks. It does not claim to repair a physically damaged drive or recover lost data.
 
-## Evidence to add
-
-Add a screenshot of Disk Utility showing the drive format and partition scheme, plus a sanitized example of the drive appearing on the other platforms. Hide serial numbers, usernames, personal filenames, and other identifying details before posting screenshots publicly.
